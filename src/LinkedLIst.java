@@ -1,7 +1,6 @@
-import java.util.Collections;
 import java.util.LinkedList;
 
-public class LinkedLIst {
+public class LinkedLIst<N> {
     static void linkedList() { // this is use for stack and queue also in linkedlist
         LinkedList<String> linkedList = new LinkedList<>();
         linkedList.push("A"); // last in first out

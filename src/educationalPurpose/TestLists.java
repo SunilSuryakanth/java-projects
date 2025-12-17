@@ -1,9 +1,9 @@
-package DynamicArray;
+package educationalPurpose;
 import java.util.*;
 
-public class Test {
+public class TestLists {
     public static void main(String[] args) {
-        Test t = new Test(3);
+        TestLists t = new TestLists(3);
         System.out.println("is Empty is: " + t.isEmpty());
         t.add("Sunil");
         t.add(3);
@@ -28,10 +28,10 @@ public class Test {
     int size;
     int capacity = 10;
     Object arr[];
-    Test() {
+    TestLists() {
         this.arr = new Object[capacity];
     }
-    Test(int capacity) {
+    TestLists(int capacity) {
         this.capacity = capacity;
         this.arr = new Object[capacity];
     }
